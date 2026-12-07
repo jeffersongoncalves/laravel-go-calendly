@@ -2,6 +2,10 @@
 
 # Laravel Go Calendly
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-calendly?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-calendly/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-calendly/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-calendly/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-calendly?style=flat-square)](LICENSE.md)
+
 Calendly API v2 client for [Laravel for Go](https://go.laravel.com): current user, event types, scheduled events and invitees, cancellations, available and busy times, webhook subscriptions and organization members.
 
 Go port of [jeffersongoncalves/laravel-calendly](https://github.com/jeffersongoncalves/laravel-calendly). A refused call is a `*calendly.APIError` (the body's `message` or `title`, the status and the whole body) instead of a `null`.
